@@ -12,7 +12,7 @@
     
     printf("horas trabalhadas:%d\n minutos:%d\n",x,y);
      
-     t=x*60;
+     t=x*60+y;
      printf("total:%d\n",t);
      
      if(t>=480) {
